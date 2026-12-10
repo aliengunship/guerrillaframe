@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "latest": {
-    "version": "0.3.1",
-    "date": "2026-11-23",
-    "notes": "Slate now tells you when a new version is available. Licensing runs through Polar.",
+    "version": "0.3.2",
+    "date": "2026-12-10",
+    "notes": "Proofreading now works without a licence. Final Draft exports open correctly in Fade In. Fixed the chunk size setting not being applied.",
     "downloadUrl": "https://aliengunship.github.io/guerrillaframe/"
   },
   "endOfLife": [],
