@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "latest": {
-    "version": "0.3.2",
-    "date": "2026-12-10",
-    "notes": "Proofreading now works without a licence. Final Draft exports open correctly in Fade In. Fixed the chunk size setting not being applied.",
+    "version": "0.3.4",
+    "date": "2026-12-11",
+    "notes": "You can now edit breakdown tag names, across all scenes or just one. Scene heading locations are no longer tagged as set dressing. Clearer Remove button.",
     "downloadUrl": "https://aliengunship.github.io/guerrillaframe/"
   },
   "endOfLife": [],
